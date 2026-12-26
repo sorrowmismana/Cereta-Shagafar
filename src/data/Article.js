@@ -1,8 +1,8 @@
 import Pafumis from "../assets/factions/Pafumis.PNG"
 import Manue from "../assets/characters/manue.PNG"
 import Lohtikhar from "../assets/items/Shagafarian-Lohtikhar.png"
-import Lankhar from "../assets/items/Lankhar.jpg"
-import bambooJerky from "../assets/items/bamboo_jerky.jpg"
+import Lankhar from "../assets/items/lankhar.jpg"
+import bambooJerky from "../assets/items/1.png"
 
 export const articles = [
     { 
@@ -15,13 +15,13 @@ export const articles = [
         id: "bambooJerky", 
         name: "Bamboo Jerky", 
         image: bambooJerky,
-        category: "Religion",
+        category: "Food",
     },
     { 
         id: "lohtikhar", 
         name: "Lohtikhar", 
         image: Lohtikhar,
-        category: "Religion",
+        category: "Food",
         descriptionPage: {
             Overview: "A rare delicacy that is often seen on the table of merchant, royal familiies and pafumis knight. Lohtikhar is made from sugar aquired through trading with Haradoc mixed with salt. it is often used as gift to tie the knot on alliance, cooperation and agreement. Lohtikhar is known for its smooth richness that is complement by the bold salty flavor which kept it from being overwhelming."
         },
@@ -31,7 +31,7 @@ export const articles = [
         id: "lankhar", 
         name: "Lankhar", 
         image: Lankhar,
-        category: "Science",
+        category: "Food",
         descriptionPage: {
             Overview: "the food that helds up the Shagafarian military, industry and agriculture labor forces, it is so thick and dense that that it is lovingly refered to as a 'brick' by the shagafarian people. Lankhar's tough and reliable nature has given birth to the term 'heart made of lankhar' which is used to describe individual who are seemingly rough but inside are genuinly sweet and reliable. The long shelf-life of this nutrition brick have make it a stable for the Shagafarian empire to produce in a massive scale for uses as standard rations."
         },

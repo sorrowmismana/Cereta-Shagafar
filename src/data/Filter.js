@@ -7,6 +7,6 @@ export const filters = [
     {
         id: "category",
         label: "Category",
-        options: ["All","Religion","Military","Science",],
+        options: ["All","Religion","Military","Science","Food"],
     },
 ]

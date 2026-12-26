@@ -1,0 +1,21 @@
+.wrapper{
+    width: 90%;
+    max-width: 2500px;
+    margin:  6vw auto 0 ;
+}
+
+.frameWrapper{
+    width: 100%;
+    display: grid;
+    grid-template-areas:
+        "faction1 item1 faction2"
+        "faction1 item2 faction2";
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1vw;
+    align-items: start;       /* no stretching, no distortion */
+}
+
+.faction1{ grid-area: faction1; }
+.item1{    grid-area: item1; }
+.item2{    grid-area: item2; }
+.faction2{ grid-area: faction2; }

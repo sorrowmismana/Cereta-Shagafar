@@ -15,3 +15,10 @@
     width: 100%;
     margin-left: -0.080em; 
 }
+
+.factionGrid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+
+}

@@ -8,7 +8,7 @@ function FactionPage(){
             <div className="factionPageTitle">
                 <p>FACTIONS</p>
             </div>
-            <div className="FactionGrid">
+            <div className="factionGrid">
                 {factions.map(faction => (
                 <FactionCard key={faction.id} {...faction}/>
             ))}
