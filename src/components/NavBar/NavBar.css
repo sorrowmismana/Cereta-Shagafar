@@ -102,6 +102,7 @@
         background-color: #840032;
         justify-content: center;
         align-content: center;
+        position: fixed;
         transition: 
                 transform 0.5s ease 0s;
     }
@@ -128,7 +129,36 @@
         gap: 2.5vw;
     }
 
+    .searchBar{
+        width: 100%;
+        height: 100%;
+    }
 
+    .searchInput{
+        padding-left: 4vw;
+        width: 100%;
+        height: 100%;
+        box-sizing: border-box;
+        background: #4B0C24;
+        font-size: calc(var(--navh)*1.2);
+        color: #FCA311;
+        font-family: "IBM Plex Mono", monospace;
+        font-weight: 500;
+        outline: none;
+        border: none;
+
+    }
+
+    .searchInput::placeholder{
+        color: rgba(252, 163, 17, 0.37);
+        font-family: "Inter", sans-serif;
+        font-weight: 300;;
+    }
+
+    input,
+    textarea {
+    caret-color: #FCA311; 
+    }
     .dropdownNav{
         display: block;
         position: fixed;

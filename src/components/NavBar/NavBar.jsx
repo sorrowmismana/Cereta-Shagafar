@@ -7,7 +7,7 @@ import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 
 
-function NavBar(){
+function NavBar({value, onChange}){
 
     const location = useLocation()
 
@@ -16,6 +16,13 @@ function NavBar(){
     function toggleMenu(){
         setMenuOpen(!menuOpen);
         console.log("1")
+    }
+
+    function handleChange(event){
+        onChange(event.target.value);
+    }
+    function handleClear(){
+        onChange("");
     }
 
     useEffect(function(){
@@ -38,9 +45,19 @@ function NavBar(){
             </div>
             <div className={`dropdownNav ${menuOpen ? "open": ""}`}>
                 <div className="dropDownNavWrapper">
-                    <div className="dropDownNavSearchDiv"></div>
                     <div className="dropDownNavBar"></div>
-                    <div className="dropDownNavSearchWrapper"></div>
+                    <div className="dropDownNavSearchDiv">
+                        <div className="searchBar">
+                            <input
+                                type="search"
+                                className="searchInput"
+                                value={value}
+                                onChange={handleChange}
+                                placeholder="Search"
+                            />
+
+                        </div>
+                    </div>
                     <div className="dropDownNavOption">
                         {navLink.map(navLink => (<TransitionLink key={navLink.to} to={navLink.to}>{navLink.label}</TransitionLink>))}
                     </div>
