@@ -1,7 +1,7 @@
 import Pafumis from "../assets/factions/Pafumis.PNG"
 import Manue from "../assets/characters/manue.PNG"
 import Lohtikhar from "../assets/items/Shagafarian-Lohtikhar.png"
-import Lankhar from "../assets/items/lankhar.jpg"
+import Lankhar from "../assets/items/Lankhar.jpg"
 import bambooJerky from "../assets/items/1.png"
 
 export const articles = [
