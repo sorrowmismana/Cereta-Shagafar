@@ -48,5 +48,10 @@ export const articles = [
         image: Pafumis,
         category: "Military",
     },
+    { 
+        id: "Bird Master", 
+        name: "Bird Master", 
+        category: "Religion",
+    },
 ];
 

@@ -3,11 +3,15 @@ import { Link } from "react-router-dom";
 import { CategoryIcon } from "../../data/CategoryIcon";
 import { useLayoutEffect, useRef } from "react";
 import { TransitionLink } from "../Transition/Transition";
+import placeholder from "../../assets/items/item_placeholder.svg"
+import itemPlaceholderHighlighted from "../../assets/items/item_placeholder_highlighted.svg"
 
 
 function useFitText(deps){
     const ref = useRef(null);
 
+    
+    
     useLayoutEffect(function(){
         const el = ref.current;
         if (!el) return;
@@ -39,13 +43,21 @@ function useFitText(deps){
 }
 
 function ArticleCard({id, name, image, category}){
+
     const icon = CategoryIcon[category];
     const iconStyle = icon ? { "--icon": `url("${icon}")` } : {}; 
     const titleRef = useFitText([name])
     return(
         <TransitionLink to={`/articles/${id}`} className="articleCard" style={iconStyle}>
             <div className="image">
-                <img src={image}/>
+                {image ? (
+                    <img src={image} alt={name}/>
+                ):(
+                    <div className="imagePlaceholder" style={{ backgroundImage: `url("${placeholder}")` }}>
+                        <div className="placeholderGlyph"></div>
+                    </div>
+                )}
+
             </div>
             <div className="articleIcon">
                 <div className="articleCardIcon">
